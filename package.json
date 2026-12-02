@@ -1,21 +1,16 @@
 {
-  "name": "minecraft-afk-bot",
-  "version": "1.0.0",
+  "name": "mc-afk-bot",
+  "version": "1.1.0",
   "private": true,
-  "description": "A stationary Minecraft Java bot with a local web control panel.",
-  "main": "src/server.js",
+  "description": "Minecraft Java 26.2 connection bot with an HTTP status endpoint",
+  "main": "index.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "node --watch src/server.js",
-    "test": "node --test test/*.test.js",
-    "check": "node --check src/server.js && node --check src/bot-manager.js && node --check src/server-address.js"
+    "start": "node index.js"
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=22"
+  },
   "dependencies": {
-    "express": "^5.1.0",
-    "mineflayer": "^4.29.0",
-    "minecraft-protocol": "^1.62.2",
-    "minecraft-data": "^3.90.0",
-    "ws": "^8.18.3"
+    "mineflayer": "https://github.com/Complexity-ML/mineflayer-26.2/releases/download/complexity-26.2.3/mineflayer-complexity-26.2.3.tgz"
   }
 }
