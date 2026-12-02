@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101510">
+  <title>Blockstay — Minecraft Bot</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="#"><span class="brand-mark">▦</span><span>BLOCKSTAY<small>JAVA CONTROL PANEL</small></span></a><span id="socket" class="connection-pill"><i></i> Связь с панелью</span></header>
+    <section class="intro"><div><div class="eyebrow">СТАТУС СЕССИИ</div><h1>Тихо. На месте.</h1><p>Минималистичная панель управления Minecraft-ботом.</p></div><div id="status" class="status-pill status-offline"><i></i><span>OFFLINE</span></div></section>
+    <section class="grid">
+      <article class="card control-card"><div class="card-heading"><div><span class="eyebrow">ПОДКЛЮЧЕНИЕ</span><h2>Сессия</h2></div><span class="subtle">Minecraft Java</span></div>
+        <form id="settings-form"><label for="server">Адрес сервера</label><input id="server" name="server" placeholder="play.example.net[:25565]" autocomplete="url" required maxlength="255"><label for="username">Никнейм</label><input id="username" name="username" placeholder="YourName" autocomplete="nickname" required maxlength="16" pattern="[A-Za-z0-9_]{1,16}"><label for="auth">Авторизация</label><select id="auth" name="auth"><option value="offline">Обычная (offline-mode сервер)</option><option value="microsoft">Microsoft account</option></select><p class="hint">Вход Microsoft может открыть ссылку/код в логах сервера. Не вводите пароль Microsoft в эту панель.</p><button class="button button-secondary" id="save" type="submit">Сохранить настройки</button></form>
+        <div class="actions"><button class="button button-primary" id="start">▶ &nbsp; START</button><button class="button button-stop" id="stop" disabled>■ &nbsp; STOP</button></div><div id="notice" class="notice" role="status" aria-live="polite"></div>
+      </article>
+      <article class="card telemetry"><div class="card-heading"><div><span class="eyebrow">ТЕЛЕМЕТРИЯ</span><h2>Состояние</h2></div><span class="live-dot"><i></i> LIVE</span></div><div class="metrics"><div class="metric"><span>Игровой ник</span><strong id="metric-name">—</strong></div><div class="metric"><span>Сервер</span><strong id="metric-server">—</strong></div><div class="metric"><span>Версия Minecraft</span><strong id="metric-version">Ожидание</strong></div><div class="metric"><span>Протокол</span><strong id="metric-protocol">—</strong></div><div class="metric"><span>Время сессии</span><strong id="metric-uptime">00:00:00</strong></div><div class="metric"><span>Подключения / отключения</span><strong><b id="metric-connects">0</b> / <b id="metric-disconnects">0</b></strong></div></div><div class="callout"><span>i</span><p>ONLINE отображается только после фактического появления бота в игровом мире.</p></div><div id="error-box" class="error-box hidden"></div></article>
+    </section>
+    <section class="card logs-card"><div class="card-heading"><div><span class="eyebrow">АКТИВНОСТЬ</span><h2>События и диагностика</h2></div><button id="clear-logs" class="text-button">Очистить на экране</button></div><div id="logs" class="logs"><div class="empty">Логи появятся после запуска.</div></div></section>
+    <footer><span>Работает только там, где AFK-боты разрешены правилами сервера.</span><span>Никаких атак, перемещений или обхода таймаутов.</span></footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>

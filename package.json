@@ -2,7 +2,7 @@
   "name": "minecraft-afk-bot",
   "version": "1.0.0",
   "private": true,
-  "description": "Minecraft Java Edition AFK bot with web control panel",
+  "description": "A stationary Minecraft Java bot with a local web control panel.",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
