@@ -1,0 +1,21 @@
+{
+  "name": "minecraft-afk-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minecraft Java Edition AFK bot with web control panel",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js",
+    "check": "node --check src/server.js && node --check src/bot-manager.js && node --check src/server-address.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mineflayer": "^4.29.0",
+    "minecraft-protocol": "^1.62.2",
+    "minecraft-data": "^3.90.0",
+    "ws": "^8.18.3"
+  }
+}
